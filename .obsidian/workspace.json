@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "03_Projects/Projekt_CLI-Grundlagen.md",
+                "file": "_Dashboard.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Projekt_CLI-Grundlagen"
+              "title": "_Dashboard"
             }
           }
         ]
@@ -94,7 +94,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "03_Projects/Projekt_CLI-Grundlagen.md",
+                "file": "_Dashboard.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -104,7 +104,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Rückverweise auf Projekt_CLI-Grundlagen"
+              "title": "Rückverweise auf _Dashboard"
             }
           },
           {
@@ -113,12 +113,12 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "03_Projects/Projekt_CLI-Grundlagen.md",
+                "file": "_Dashboard.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "Ausgehende Links von Projekt_CLI-Grundlagen öffnen"
+              "title": "Ausgehende Links von _Dashboard öffnen"
             }
           },
           {
@@ -156,13 +156,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "03_Projects/Projekt_CLI-Grundlagen.md",
+                "file": "_Dashboard.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Gliederung von Projekt_CLI-Grundlagen"
+              "title": "Gliederung von _Dashboard"
             }
           }
         ]
@@ -183,8 +183,14 @@
       "bases:Neue Base erstellen": false
     }
   },
-  "active": "d28a6bb257fdc6d1",
+  "active": "6cbe81f857025623",
   "lastOpenFiles": [
+    "01_Daily_Notes/2026-05-20_Tagesbericht.md",
+    "_Dashboard.md",
+    "Unbenannt",
+    "_Dashboard",
+    "2026-05-20.md",
+    "Unbenannt.canvas",
     "02_Lab_Logs/2026-05-20_KeePassXC-Troubleshooting.md",
     "03_Projects/Projekt_CLI-Grundlagen.md"
   ]
